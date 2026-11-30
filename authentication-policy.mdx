@@ -1,16 +1,31 @@
 ---
-title: "SSO: Authentication Policy"
+title: "Authentication Policy (SSO)"
+description: "Learn about configuring Single Sign-On (SSO) for your organization. This feature requires Organizational Administrator access and assistance from Captivated Support."
 ---
-
-Authentication Policy allows Administrators to control how Users within their organization sign in to Captivated.
 
 You can allow your team to sign in using a **Captivated password, Google account, Microsoft/Outlook account, or a combination of these methods**.
 
 For organizations using Google Workspace or Microsoft 365, this provides a convenient way for employees to access Captivated using their existing accounts.
 
-<Note>
-  Authentication Policy settings are available to organization Administrators when this feature is enabled for their account. If you don't see these settings, contact Captivated Support.
-</Note>
+<Info>
+  **Restricted Access**
+
+  Authentication Policy is only available to designated Organizational Administrators. Standard Account Administrators do not have access to these settings.
+
+  If your organization is interested in enabling Single Sign-On (SSO), contact Captivated Support for assistance.
+</Info>
+
+## Before You Begin
+
+Authentication Policy is not a standard Account Administration setting.
+
+To configure Single Sign-On (SSO):
+
+- Authentication Policy must be enabled by Captivated Support.
+- You must have Organizational Administrator permissions.
+- Your organization must have a supported identity provider.
+
+If you do not see Authentication Policy in your Administration settings, contact Captivated Support to discuss enabling this feature for your organization.
 
 ## Access Your Authentication Policy
 
@@ -130,25 +145,37 @@ If Captivated makes an update on your organization's behalf, the change will be 
 
 ## Frequently Asked Questions
 
-<Accordion title="Can different Users have different sign-in requirements?">
-  No. Authentication Policy applies to the entire organization, rather than individual Users.
-</Accordion>
+<AccordionGroup>
+  <Accordion title="Why don't I see Authentication Policy in my Administration settings?">
+    Authentication Policy is restricted to designated Organizational Administrators and is not available to standard Account Administrators.
 
-<Accordion title="Can we allow both Google and Microsoft sign-in?">
-  Yes. Turn off Automatic and enable both Google and Microsoft/Outlook under Identity Providers.
-</Accordion>
+    If your organization is interested in configuring its Authentication Policy or enabling Single Sign-On (SSO), contact Captivated Support.
+  </Accordion>
 
-<Accordion title="Why don't I see the password reset option?">
-  Your organization may have disabled Password as an approved sign-in method. Contact your Administrator to confirm your organization's Authentication Policy.
-</Accordion>
+  <Accordion title="Can I enable Single Sign-On (SSO) myself?">
+    Authentication Policy requires assistance from Captivated Support to enable. Once enabled, only designated Organizational Administrators can configure these settings.
+  </Accordion>
 
-<Accordion title="What happens if we enable only one sign-in method?">
-  After entering their email address, Users are directed to the single enabled Identity Provider without having to select from multiple options.
-</Accordion>
+  <Accordion title="Can different Users have different sign-in requirements?">
+    No. Authentication Policy applies to the entire organization, rather than individual Users.
+  </Accordion>
 
-<Accordion title="Will this affect our Terminal Users?">
-  No. Terminal Users continue using their existing PIN-based access.
-</Accordion>
+  <Accordion title="Can we allow both Google and Microsoft sign-in?">
+    Yes. An Organizational Administrator can turn off **Automatic** and enable both **Google** and **Microsoft/Outlook** under Identity Providers.
+  </Accordion>
+
+  <Accordion title="Why don't I see the password reset option?">
+    Your organization may have disabled **Password** as an approved sign-in method. Contact your Administrator to confirm your organization's Authentication Policy.
+  </Accordion>
+
+  <Accordion title="What happens if we enable only one sign-in method?">
+    After entering their email address, Users are directed to the single enabled Identity Provider without having to select from multiple options.
+  </Accordion>
+
+  <Accordion title="Will this affect our Terminal Users?">
+    No. Terminal Users continue using their existing PIN-based access.
+  </Accordion>
+</AccordionGroup>
 
 ## Need Help?
 
