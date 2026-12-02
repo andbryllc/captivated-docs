@@ -1,0 +1,356 @@
+---
+title: "Requesting Payments via Announcements"
+description: "Send personalized payment requests to multiple contacts at once, each with their own payment amount and secure payment link."
+---
+
+Payment Requests via Announcements allows you to send an Announcement while providing each recipient with their own payment request, payment amount, and secure link to pay.
+
+Rather than sending payment requests one conversation at a time, you can request payments from hundreds of customers in a single send.
+
+## Common Use Cases
+
+- Monthly invoices
+- Outstanding or past-due balances
+- Seasonal service prepayments
+- Service deposits
+- Membership dues
+- Tuition payments
+- Annual renewals
+
+For example, you could send one Announcement to 200 customers, each with a different outstanding balance. Every customer receives an individual payment request for their own amount.
+
+## Requirements
+
+Payment Requests via Announcements combines three Captivated features:
+
+<table>
+  <colgroup>
+    <col width="185" />
+    <col width="325" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[Announcements](/premium-features/announcements)</td>
+      <td>Send messages to multiple contacts at once.</td>
+    </tr>
+    <tr>
+      <td>[Custom Fields](/premium-features/custom-fields)</td>
+      <td>Store each contact's individual payment amount.</td>
+    </tr>
+    <tr>
+      <td>[Express Pay](/premium-features/express-pay)</td>
+      <td>Create payment requests and collect payments.</td>
+    </tr>
+  </tbody>
+</table>
+
+<Check>
+  **Already have all three features?** There is no additional subscription charge to use Payment Requests via Announcements. If you're missing a feature, you only need to add the one(s) you don't currently have.
+</Check>
+
+Contact Captivated Support to enable this functionality for your organization and ensure the appropriate Users have access.
+
+Your payment provider must also be connected and shared with the Users who will be sending payment requests.
+
+<Note>
+  Standard Express Pay processing fees and your existing convenience-fee settings apply to each payment.
+</Note>
+
+## Create a Payment Announcement
+
+<Steps>
+  <Step title="Add Payment Amounts to Your Contacts">
+    If you're requesting different amounts from each recipient, you'll need a Custom Field to store each contact's payment amount.
+
+    Contact Captivated Support to create a Custom Field, such as **Payment Amount**, with a corresponding Merge Field of `{{payment_amount}}`.
+
+    You can populate this field in two ways:
+
+    - Import a CSV containing your contacts and their payment amounts.
+    - Manually update the Custom Field on each contact's record.
+
+    When importing a CSV, include the Merge Field as the column heading.
+
+    For example:
+
+    | First Name | Last Name | Mobile Number | `{{payment_amount}}` |
+    | :-- | :-- | :-- | :-- |
+    | Sally | Smith | 3175550101 | 222.50 |
+    | Michael | Jones | 3175550102 | 325.00 |
+    | Sarah | Williams | 3175550103 | 150.00 |
+
+    Learn more about [Importing Contacts](/features/importing-contacts).
+
+    <Tip>
+      We recommend storing payment amounts as plain numbers with two decimal places, such as `125.00`, to keep your data and message formatting consistent.
+    </Tip>
+  </Step>
+  <Step title="Create an Announcement">
+    1. Open **Messages**.
+    2. Select **Announcements**.
+    3. Create a new Announcement.
+    4. Select your recipients using Tags, individual Contacts, or a combination of both.
+    5. Review your **Estimated Recipients**.
+
+    Make sure the selected contacts have the correct payment amounts populated before continuing.
+  </Step>
+  <Step title="Compose Your Message">
+    Write your message or select an existing [Template](/features/templates).
+
+    Use Merge Fields to personalize the message for each recipient.
+
+    For example:
+
+    ```text
+    {{salutation}}, your outstanding balance of ${{payment_amount}} is ready for payment. Please use the link below to pay. Thank you!
+    ```
+
+    Each recipient will see their own information populated in the message.
+
+    <Note>
+      Payment amounts inserted into the message body appear exactly as they are stored on the contact. If your Custom Field values already contain a dollar sign, do not add another dollar sign before the Merge Field.
+    </Note>
+  </Step>
+  <Step title="Attach a Payment Request">
+    Open the attachment menu in the message composer and select **Add payment request**.
+
+    Complete the following fields in the **Attach Payment Request** panel:
+
+    | Field | Description |
+    | :-- | :-- |
+    | **Provider** | Select the connected payment provider you want to use. |
+    | **Amount** | Enter a Merge Field, such as `{{payment_amount}}`, to request each recipient's individual balance, or enter a fixed amount. Required. |
+    | **Reference #** | Enter a reference to help identify the payment requests in your Payments Dashboard. Required. |
+    | **Payment Description** | Enter an optional description of what the payment is for. |
+
+    <Tip>
+      If every recipient owes the same amount, enter a fixed amount, such as `50.00`, instead of a Merge Field.
+    </Tip>
+
+    Each recipient will receive a separate payment request with their own secure payment link.
+  </Step>
+  <Step title="Review and Send">
+    Before sending your Announcement:
+
+    1. Select the appropriate **From Channel**.
+    2. Review your selected recipients and Estimated Recipients.
+    3. Verify your message content and payment amount.
+    4. Confirm that the correct payment provider and Reference # are selected.
+    5. Acknowledge the messaging requirements.
+    6. Select **Send**.
+    7. Enter the recipient count in the **Confirm Announcement** window to confirm your send.
+
+    You can also use **Schedule** to send your Announcement at a future date and time.
+
+    <Danger>
+      **Announcements cannot be recalled once sending begins.** Always verify your audience, payment amounts, and message content before sending. We strongly recommend sending a test Announcement to yourself or a small internal group first.
+    </Danger>
+  </Step>
+</Steps>
+
+## Understanding Payment Amounts
+
+When a Merge Field is used in the **Amount** field, Captivated reads the payment amount stored on each recipient's contact record and creates an individual payment request.
+
+For example:
+
+| Recipient | Stored Payment Amount | Payment Requested |
+| :-- | :-- | :-- |
+| Sally | 222.50 | \$222.50 |
+| Michael | 325.00 | \$325.00 |
+| Sarah | 150.00 | \$150.00 |
+
+All three customers receive the same Announcement, but each receives their own payment request and secure payment link.
+
+### Supported Amount Formats
+
+Captivated supports several payment amount formats:
+
+| Custom Field Value | Requested Amount |
+| :-- | :-- |
+| `325` | \$325.00 |
+| `325.00` | \$325.00 |
+| `$325` | \$325.00 |
+| `1,000.50` | \$1,000.50 |
+| `1.000,50` | \$1,000.50 |
+| `CAD 100` | CA\$100.00 |
+
+Payment amounts must be greater than zero. USD and CAD are supported.
+
+For consistency, we recommend using plain numbers with two decimal places when importing payment amounts.
+
+### Duplicate Contacts
+
+If multiple contact records share the same phone number, Captivated uses the payment amount stored on the specific contact included in your Announcement.
+
+This is the contact you selected individually or the contact that matched your Tag criteria.
+
+For example, if two contact records share a phone number:
+
+- One contact has a payment amount of \$150.
+- The other contact has a blank payment amount.
+
+If the contact with the blank amount is included in the Announcement, that recipient's message will fail. Captivated will not use the \$150 amount stored on the other contact.
+
+<Warning>
+  Review duplicate contact records before sending payment Announcements to ensure the correct contact and payment amount are being used.
+</Warning>
+
+### Formatting Amounts in Your Message
+
+The payment amount displayed in your message body is inserted exactly as it is stored in the Custom Field.
+
+For example:
+
+| Stored Value | Message Format | Recipient Sees |
+| :-- | :-- | :-- |
+| `325.00` | `${{payment_amount}}` | \$325.00 |
+| `$325.00` | `{{payment_amount}}` | \$325.00 |
+| `$325.00` | `${{payment_amount}}` | \$\$325.00 |
+
+Keep your Custom Field values consistent to avoid unexpected formatting in your messages.
+
+## Review Your Announcement Results
+
+After sending your Announcement, review the results to see how many messages were sent successfully and how many failed.
+
+### What Causes a Payment Announcement to Fail?
+
+A recipient's message may fail if:
+
+- Their payment amount is blank or missing.
+- Their payment amount contains invalid text, such as `N/A` or `TBD`.
+- Their payment amount is zero or negative.
+- Their payment amount uses an unsupported currency.
+- Their payment amount exceeds the payment provider's maximum allowed amount.
+- A payment provider has not been selected.
+
+Standard messaging delivery restrictions may also apply.
+
+<Info>
+  If Captivated cannot create a payment request for a recipient, that recipient will not receive the message or a payment link. Other eligible recipients are not affected.
+</Info>
+
+Your Announcement results and downloadable CSV identify failed recipients. Detailed payment-related failure reasons are not currently displayed in these results.
+
+### Resend to Failed Recipients
+
+If some recipients did not receive your Announcement:
+
+1. Review the failed recipients in your Announcement results.
+2. Locate the contact records included in the original Announcement.
+3. Correct any missing or invalid payment amounts.
+4. Create a new Announcement targeting only the failed recipients.
+5. Review the recipient count and payment details before sending.
+
+<Danger>
+  Do not resend the Announcement to your entire original audience. Doing so could create duplicate payment requests for customers who already received one.
+</Danger>
+
+## Track and Manage Payments
+
+Each recipient receives an individual Express Pay payment request.
+
+To view your payment requests:
+
+1. Open **Dashboards**.
+2. Select **Payments**.
+3. Open the **Payment Requests** tab.
+
+You can review payment statuses and use the Reference # to help identify requests associated with a particular Announcement.
+
+Because each payment request is separate, you can manage individual requests without affecting the other recipients.
+
+Customers complete their payments through the standard Express Pay checkout experience. Available payment methods may include:
+
+- Credit or debit card
+- Bank account (ACH)
+- Apple Pay
+- Google Pay
+
+Available payment methods depend on your connected payment provider and its configuration.
+
+## Best Practices
+
+- **Review your payment data.** Make sure each contact has the correct balance before importing or sending.
+- **Use consistent amount formatting.** Plain numbers with two decimal places are recommended.
+- **Check your audience.** Verify your Tags, selected Contacts, and Estimated Recipients.
+- **Use recognizable Reference Numbers.** Choose references that help you identify payment requests in your Payments Dashboard.
+- **Send a test first.** Confirm the message, payment amount, and payment link appear as expected.
+- **Review your Announcement results.** Check for failed recipients after every send.
+- **Avoid duplicate requests.** Only resend to recipients who did not receive the original request.
+- **Follow messaging requirements.** All standard Announcement consent and messaging requirements still apply.
+
+## Frequently Asked Questions
+
+<AccordionGroup>
+  <Accordion title="Does this feature cost extra?">
+    There is no additional subscription charge for Payment Requests via Announcements if you already have Announcements, Custom Fields, and Express Pay.
+
+    If you're missing any of these features, contact Captivated Support to discuss adding them.
+
+    Standard Express Pay processing fees still apply.
+  </Accordion>
+
+  <Accordion title="Can I request a different amount from each customer?">
+    Yes. Use a Custom Field Merge Field, such as `{{payment_amount}}`, in the Amount field when attaching your payment request.
+
+    Captivated will create a separate payment request using the amount stored on each recipient's contact record.
+  </Accordion>
+
+  <Accordion title="Can I request the same amount from everyone?">
+    Yes. Enter a fixed amount in the Amount field instead of a Merge Field. Each recipient will receive their own payment request for that amount.
+  </Accordion>
+
+  <Accordion title="What happens if a customer doesn't have a valid payment amount?">
+    If Captivated cannot create a payment request using the recipient's amount, that recipient's message will fail and will not be delivered.
+
+    Other eligible recipients will still receive their payment requests.
+  </Accordion>
+
+  <Accordion title="Why did a payment request fail when the contact has an amount?">
+    Check whether multiple contact records share the same phone number.
+
+    Captivated uses the amount stored on the specific contact selected or included by a Tag in your Announcement. It does not use amounts stored on other contact records sharing that phone number.
+
+    Also verify that the amount is greater than zero and uses a supported currency and format.
+  </Accordion>
+
+  <Accordion title="Can customers see other recipients or their payment amounts?">
+    No. Each recipient receives an individual message and payment request. Recipients cannot see other customers, their payment amounts, or their responses.
+  </Accordion>
+
+  <Accordion title="Where can I see who has paid?">
+    Navigate to **Dashboards > Payments > Payment Requests** to review individual payment requests and their statuses.
+  </Accordion>
+
+  <Accordion title="Can I resend a payment Announcement?">
+    An existing Announcement cannot be edited or resent in place.
+
+    If you need to resend payment requests to failed recipients, correct their payment information and create a new Announcement targeting only those contacts.
+  </Accordion>
+
+  <Accordion title="Can I cancel an individual payment request?">
+    Yes. Each recipient's payment request is separate and can be managed individually without affecting other recipients' requests.
+  </Accordion>
+
+  <Accordion title="Why don't I see Add payment request when creating an Announcement?">
+    Payment Requests via Announcements must be enabled for your organization.
+
+    You must also have access to Announcements and an appropriately configured payment provider.
+
+    Contact Captivated Support for assistance.
+  </Accordion>
+</AccordionGroup>
+
+## Need Help?
+
+If you're interested in enabling Payment Requests via Announcements or need assistance setting up your payment provider, Custom Fields, or Announcement access, contact Captivated Support.
+
+You can reach our team through the **Support** option in Captivated or text **317.316.3600**.

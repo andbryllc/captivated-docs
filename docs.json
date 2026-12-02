@@ -117,6 +117,7 @@
           "premium-features/requesting-a-form",
           "premium-features/secure-chat",
           "premium-features/express-pay",
+          "untitled-page",
           "premium-features/connecting-authorize-net"
         ],
         "root": "premium-features/index"
