@@ -290,5 +290,542 @@
         ]
       }
     ]
-  }
+  },
+  "seo": {
+    "organization": {
+      "name": "Captivated",
+      "legalName": "Captivated LLC",
+      "url": "https://captivated.works"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/blog",
+      "destination": "https://captivated.works/blog/"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq/index"
+    },
+    {
+      "source": "/features",
+      "destination": "/features/index"
+    },
+    {
+      "source": "/help/adding-a-profile-photo",
+      "destination": "getting-started/adding-a-profile-photo#updating-your-profile-photo"
+    },
+    {
+      "source": "/help/adding-an-internal-note",
+      "destination": "/features/adding-an-internal-note#internal-notes"
+    },
+    {
+      "source": "/help/admin-account-contact-card",
+      "destination": "/administration/admin-account-contact-card#account-contact-card"
+    },
+    {
+      "source": "/help/admin-account-usage",
+      "destination": "/administration/admin-account-usage#account-usage-and-billing"
+    },
+    {
+      "source": "/help/admin-channels",
+      "destination": "/administration/admin-channels"
+    },
+    {
+      "source": "/help/admin-queues",
+      "destination": "/administration/admin-queues#managing-queues"
+    },
+    {
+      "source": "/help/admin-teams",
+      "destination": "/administration/admin-teams#managing-teams"
+    },
+    {
+      "source": "/help/admin-users",
+      "destination": "/administration/admin-users#managing-users"
+    },
+    {
+      "source": "/help/administration",
+      "destination": "/administration/administration#administration-section-video-overview"
+    },
+    {
+      "source": "/help/ai-summaries-and-bubble-based-scrolling",
+      "destination": "/ai-conversation-summaries-and-bubble-based-scrolling#ai-conversation-summaries"
+    },
+    {
+      "source": "/help/announcements-2",
+      "destination": "/faq/announcements-2"
+    },
+    {
+      "source": "/help/announcements",
+      "destination": "/premium-features/announcements#access-announcements"
+    },
+    {
+      "source": "/help/archive-contacts",
+      "destination": "/features/archive-contacts#archive-a-contact"
+    },
+    {
+      "source": "/help/archiving",
+      "destination": "/faq/archiving"
+    },
+    {
+      "source": "/help/automation-events-workflows",
+      "destination": "/premium-features/automation-events-workflows#automation-events-and-workflows"
+    },
+    {
+      "source": "/help/away-message",
+      "destination": "/getting-started/away-message"
+    },
+    {
+      "source": "/help/best-texting-practices-for-your-business",
+      "destination": "/getting-started/best-texting-practices-for-your-business#business-texting-best-practices"
+    },
+    {
+      "source": "/help/best-texting-practices-for-your-dealership",
+      "destination": "/getting-started/best-texting-practices-for-your-dealership#texting-best-practices-for-your-dealership"
+    },
+    {
+      "source": "/help/blocking-a-contact",
+      "destination": "/features/blocking-a-contact#block-a-contact"
+    },
+    {
+      "source": "/help/changing-a-contacts-phone-number",
+      "destination": "/features/creating-and-editing-contacts#edit-a-contact"
+    },
+    {
+      "source": "/help/contact-exchange-request",
+      "destination": "/features/contact-exchange-request#contact-exchange"
+    },
+    {
+      "source": "/help/contacts",
+      "destination": "/features/index"
+    },
+    {
+      "source": "/help/conversation-filtering-and-searching",
+      "destination": "/features/conversation-filtering-and-searching#filter-your-conversations"
+    },
+    {
+      "source": "/help/conversations-transferring",
+      "destination": "/features/conversations-transferring#transfer-a-conversation"
+    },
+    {
+      "source": "/help/creating-and-editing-contacts",
+      "destination": "/features/creating-and-editing-contacts#edit-a-contact"
+    },
+    {
+      "source": "/help/custom-fields",
+      "destination": "/premium-features/custom-fields#custom-fields"
+    },
+    {
+      "source": "/help/downloading-the-mobile-app",
+      "destination": "/getting-started/downloading-the-mobile-app#downloading-the-mobile-app"
+    },
+    {
+      "source": "/help/express-pay",
+      "destination": "/premium-features/express-pay#express-pay-collect-payment-via-bank-ach-and-credit-card"
+    },
+    {
+      "source": "/help/failed-messages",
+      "destination": "/faq/failed-messages"
+    },
+    {
+      "source": "/help/google-review-requests",
+      "destination": "/premium-features/google-review-requests#google-reviews"
+    },
+    {
+      "source": "/help/group-messaging",
+      "destination": "/features/group-messaging#sending-a-group-message"
+    },
+    {
+      "source": "/help/how-do-i-block-unwanted-messages-spam",
+      "destination": "/faq/how-do-i-block-unwanted-messages-spam#how-do-i-block-unwanted-messages-spam"
+    },
+    {
+      "source": "/help/how-do-i-import-contacts",
+      "destination": "/faq/how-do-i-import-contacts#how-do-i-import-contacts"
+    },
+    {
+      "source": "/help/how-do-i-update-my-billing-information",
+      "destination": "/faq/how-do-i-update-my-billing-information"
+    },
+    {
+      "source": "/help/hubspot-plugin",
+      "destination": "/integrations/hubspot-plugin#hubspot-plugin"
+    },
+    {
+      "source": "/help/hubspot",
+      "destination": "/integrations/hubspot#hubspot-integration"
+    },
+    {
+      "source": "/help/importing-contacts",
+      "destination": "/features/importing-contacts#importing-contacts"
+    },
+    {
+      "source": "/help/keyword-actions",
+      "destination": "/administration/keyword-actions#keyword-actions"
+    },
+    {
+      "source": "/help/logging-in-to-captivated",
+      "destination": "/getting-started/logging-in-to-captivated#logging-in-to-captivated"
+    },
+    {
+      "source": "/help/marketing",
+      "destination": "/getting-started/marketing"
+    },
+    {
+      "source": "/help/masking-numbers",
+      "destination": "/features/masking-numbers#number-masking"
+    },
+    {
+      "source": "/help/mentions",
+      "destination": "/features/mentions#mentions"
+    },
+    {
+      "source": "/help/message-routing-faqs",
+      "destination": "/faq/message-routing-faqs"
+    },
+    {
+      "source": "/help/message-segments",
+      "destination": "/getting-started/message-segments#what-is-a-message-segment"
+    },
+    {
+      "source": "/help/notifications",
+      "destination": "/getting-started/notifications#notifications"
+    },
+    {
+      "source": "/help/opting-out",
+      "destination": "/features/opting-out#opting-a-contact-out-or-back-in"
+    },
+    {
+      "source": "/help/outbound-calling",
+      "destination": "/features/outbound-calling#outbound-calling"
+    },
+    {
+      "source": "/help/pinning-conversations",
+      "destination": "/features/pinning-conversations#pinning-conversations"
+    },
+    {
+      "source": "/help/printing-a-conversation-transcript",
+      "destination": "/features/printing-a-conversation-transcript#print-or-download-a-transcript"
+    },
+    {
+      "source": "/help/requesting-a-form",
+      "destination": "/premium-features/requesting-a-form"
+    },
+    {
+      "source": "/help/requesting-a-location",
+      "destination": "/premium-features/requesting-a-location#requesting-a-customers-location"
+    },
+    {
+      "source": "/help/resetting-your-password",
+      "destination": "/faq/resetting-your-password"
+    },
+    {
+      "source": "/help/scheduling-a-message",
+      "destination": "/features/scheduling-a-message#schedule-a-message"
+    },
+    {
+      "source": "/help/secure-chat",
+      "destination": "/premium-features/secure-chat#secure-chat"
+    },
+    {
+      "source": "/help/secure-video-chat",
+      "destination": "/premium-features/secure-video-chat#video-chat"
+    },
+    {
+      "source": "/help/sending-a-message",
+      "destination": "/features/sending-a-message#sending-a-text-message"
+    },
+    {
+      "source": "/help/sending-attachments",
+      "destination": "/features/sending-attachments#send-an-attachment"
+    },
+    {
+      "source": "/help/sending-your-contact-card",
+      "destination": "/features/sending-your-contact-card"
+    },
+    {
+      "source": "/help/setting-up-my-profile",
+      "destination": "/getting-started/setting-up-my-profile#managing-your-profile"
+    },
+    {
+      "source": "/help/setting-your-signature",
+      "destination": "/getting-started/setting-up-my-profile#managing-your-profile"
+    },
+    {
+      "source": "/help/sms-encoding-and-special-characters",
+      "destination": "/getting-started/message-segments#how-special-characters-affect-your-messages"
+    },
+    {
+      "source": "/help/sms-error-report",
+      "destination": "/features/sms-error-report#understanding-failed-messages"
+    },
+    {
+      "source": "/help/sms-verification",
+      "destination": "/features/sms-verification#sms-verification-lookup-badge"
+    },
+    {
+      "source": "/help/success-pt1",
+      "destination": "/getting-started/success-pt1#setting-up-captivated-for-success"
+    },
+    {
+      "source": "/help/tagging-contacts",
+      "destination": "/features/tagging-contacts#managing-tags"
+    },
+    {
+      "source": "/help/team-chat",
+      "destination": "/premium-features/team-chat#team-chat"
+    },
+    {
+      "source": "/help/templates",
+      "destination": "/features/templates#templates"
+    },
+    {
+      "source": "/help/the-dashboard",
+      "destination": "/features/the-dashboard#the-dashboard"
+    },
+    {
+      "source": "/help/unreplied",
+      "destination": "/faq/unreplied#i-ve-read-a-text-why-am-i-still-seeing-a-badge-count-notification"
+    },
+    {
+      "source": "/help/voice-memos-files",
+      "destination": "/features/voice-memos-files#sending-voice-memos-and-file-attachments-on-the-mobile-app"
+    },
+    {
+      "source": "/help/what-do-i-do-if-i-am-changing-my-phone-carrier",
+      "destination": "/faq/what-do-i-do-if-i-am-changing-my-phone-carrier"
+    },
+    {
+      "source": "/help/where-can-i-see-my-account-usage",
+      "destination": "/faq/where-can-i-see-my-account-usage"
+    },
+    {
+      "source": "/help/why-cant-i-complete-a-conversation",
+      "destination": "/faq/why-cant-i-complete-a-conversation"
+    },
+    {
+      "source": "/help/why-cant-i-see-my-entire-teams-conversations",
+      "destination": "/faq/why-cant-i-see-my-entire-teams-conversations"
+    },
+    {
+      "source": "/help/why-cant-i-see-new-incoming-messages",
+      "destination": "/faq/why-cant-i-see-new-incoming-messages"
+    },
+    {
+      "source": "/%f0%9f%9a%a8-new-feature-ai-summaries",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/🚨-new-feature-ai-summaries",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/%f0%9f%9a%a8-new-feature-alert-pinning-conversations-ai-summaries-and-bubble-based-scrolling",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/🚨-new-feature-alert-pinning-conversations-ai-summaries-and-bubble-based-scrolling",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/%f0%9f%9a%a8-new-feature-group-messaging",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/🚨-new-feature-group-messaging",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/%f0%9f%9a%a8-new-features-tag-exclusions-for-announcements-editing-a-scheduled-message-note",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/🚨-new-features-tag-exclusions-for-announcements-editing-a-scheduled-message-note",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/are-your-customers-reading-your-texts",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/closing-queue-for-holidays",
+      "destination": "/administration/admin-queues#closed"
+    },
+    {
+      "source": "/compliance-opt-in-opt-out-report",
+      "destination": "/features/the-dashboard"
+    },
+    {
+      "source": "/connecting-captivated-to-sa5",
+      "destination": "/integrations/connecting-captivated-to-sa5#service-assistant-sa5-integration"
+    },
+    {
+      "source": "/contact-ownership",
+      "destination": "/features/contact-ownership#contact-ownership"
+    },
+    {
+      "source": "/custom-fields",
+      "destination": "/premium-features/custom-fields#custom-fields"
+    },
+    {
+      "source": "/customize-website-widget",
+      "destination": "/features/customize-website-widget#website-widgets"
+    },
+    {
+      "source": "/exporting-customer-list-from-sa5",
+      "destination": "/integrations/exporting-customer-list-from-sa5#exporting-contacts-from-real-green-service-assistant"
+    },
+    {
+      "source": "/full-text-search",
+      "destination": "/features/conversation-filtering-and-searching#search-conversations"
+    },
+    {
+      "source": "/google-tag-manager",
+      "destination": "/integrations/google-tag-manager#google-tag-manager-for-your-website-widget"
+    },
+    {
+      "source": "/googlechromeextension",
+      "destination": "/integrations/googlechromeextension#captivated-google-chrome-extension"
+    },
+    {
+      "source": "/how-to-connect-authorize-net-gateway-to-your-merchant-service-provider",
+      "destination": "/premium-features/connecting-authorize-net"
+    },
+    {
+      "source": "/hubspot-integration",
+      "destination": "/integrations/hubspot#hubspot-integration"
+    },
+    {
+      "source": "/hubspot-plugin",
+      "destination": "/integrations/hubspot-plugin#hubspot-plugin"
+    },
+    {
+      "source": "/jotform-integration",
+      "destination": "/premium-features/requesting-a-form"
+    },
+    {
+      "source": "/long-sms-will-be-blocked-send-mms-instead",
+      "destination": "/getting-started/message-segments#avoid-sending-excessively-long-sms-messages"
+    },
+    {
+      "source": "/love-encore",
+      "destination": "/integrations/love-encore#managing-your-love-encore-appointments"
+    },
+    {
+      "source": "/new-feature-mentions",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/new-features-global-search-status-page-announcements",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/quick-user",
+      "destination": "/features/quick-user#terminal-users"
+    },
+    {
+      "source": "/scheduling",
+      "destination": "/premium-features/scheduling#calendar-and-scheduling"
+    },
+    {
+      "source": "/send-adf-leads",
+      "destination": "/integrations/send-adf-leads#send-leads-to-your-crm-via-adf"
+    },
+    {
+      "source": "/share-the-love-referral-program",
+      "destination": "/"
+    },
+    {
+      "source": "/two-factor-authentication-2fa",
+      "destination": "/getting-started/two-factor-authentication-2fa#enable-two-factor-authentication"
+    },
+    {
+      "source": "/ui-refresh-on-beta-%e2%9c%a8",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/ui-refresh-on-beta-✨",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/updated-privacy-policy-and-terms-conditions",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/virtual-door-knock",
+      "destination": "/premium-features/virtual-door-knock#virtual-door-knock"
+    },
+    {
+      "source": "/article-categories/administration",
+      "destination": "/administration/index"
+    },
+    {
+      "source": "/article-categories/faq",
+      "destination": "/faq/index"
+    },
+    {
+      "source": "/article-categories/features",
+      "destination": "/features/index"
+    },
+    {
+      "source": "/article-categories/getting-started",
+      "destination": "/getting-started/index"
+    },
+    {
+      "source": "/article-categories/learn",
+      "destination": "/"
+    },
+    {
+      "source": "/article-categories/premium-features",
+      "destination": "/premium-features/index"
+    },
+    {
+      "source": "/article-categories/update",
+      "destination": "/"
+    },
+    {
+      "source": "/category/automotive",
+      "destination": "/integrations/love-encore#managing-your-love-encore-appointments"
+    },
+    {
+      "source": "/category/documentation",
+      "destination": "/"
+    },
+    {
+      "source": "/category/learn",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/category/update",
+      "destination": "/updates/whats-new"
+    },
+    {
+      "source": "/article-tags/account-management",
+      "destination": "/administration/index"
+    },
+    {
+      "source": "/article-tags/faq",
+      "destination": "/faq/index"
+    },
+    {
+      "source": "/article-tags/features",
+      "destination": "/features/index"
+    },
+    {
+      "source": "/article-tags/getting-started",
+      "destination": "/getting-started/index"
+    },
+    {
+      "source": "/article-tags/learn",
+      "destination": "/administration/admin-teams#managing-teams"
+    },
+    {
+      "source": "/article-tags/premium-features",
+      "destination": "/premium-features/index"
+    },
+    {
+      "source": "/article-tags/update",
+      "destination": "/"
+    }
+  ]
 }
